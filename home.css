@@ -223,7 +223,7 @@ html,body{
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  align-items: center;
+  align-items: left;
 }
 .projects {
   flex: 3;
@@ -293,7 +293,7 @@ html,body{
     display: flex;
     justify-content: left;
     align-items: flex-start;
-    gap: 50px;
+    gap: 90px;
     padding: 120px 50px 50px; /* extra top padding so navbar doesn't overlap */
     background-color: #f2e9e4;
 }
@@ -303,7 +303,7 @@ html,body{
     padding: 30px 20px;
     border-radius: 5px;
     text-align: center;
-    width: 280px;
+    width: 700px;
     box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
 }
 
@@ -327,12 +327,14 @@ html,body{
     font-weight: 700;
     margin-top: 20px;
     line-height: 1.4;
+    text-decoration: 2px solid #ffcc00 underline;
+    text-underline-offset: 10px;
+    
 }
 
 .divider {
     width: 40px;
     height: 2px;
-    background-color: #ffcc00;
     margin: 10px auto;
 }
 
@@ -399,6 +401,7 @@ html,body{
     font-size: 14px;
     color: #444;
     line-height: 1.6;
+    font-size: 15px ;
 }
 /**skills**/
 .skills-section {
@@ -427,11 +430,15 @@ html,body{
   font-weight: bold;
   margin-bottom: 10px;
   color: black;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-decoration: 3px #ffcc00 underline;
+  text-underline-offset: 10px;
 }
 
 .skills-description {
   font-size: 18px;
-  color: black;
+  color: #444;
+  font-family: Georgia, 'Times New Roman', Times, serif;
   margin-bottom: 30px;
   line-height: 1.5;
 }
@@ -447,7 +454,7 @@ html,body{
   font-weight: bold;
   margin-bottom: 5px;
   font-size: 16px;
-  color: black;
+  color: #444;
 }
 
 .skill-bar .label i {
@@ -464,7 +471,7 @@ html,body{
 
 .skill-bar .fill {
   height: 100%;
-  background-color: #2A4759;
+  background-color: #8D742F;
   border-radius: 6px;
   transition: width 0.5s ease;
 }
@@ -477,71 +484,141 @@ html,body{
 }
 
 .skills-image {
- width : 500px;
+ width : 630px;
   height: 600px;
   border-radius: 10px;
 }
 /** contacts**/
 .contact-section {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 60px 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 3rem;
+  position: relative;
   background-color: #f2e9e4;
 }
 
-.contact-title {
-  font-size: 2.2rem;
-  color: black;
-  font-weight: bold;
-  margin-bottom: 30px;
-  position: relative;
+.contact-card {
+  background-color: #ffe3e3;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  width: 280px;
 }
 
-.contact-title::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: -8px;
-  transform: translateX(-50%);
-  width: 60px;
-  height: 3px;
-  background-color: #2A4759;
-  border-radius: 5px;
+.contact-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #f86d70;
+  padding: 4px;
+}
+
+.contact-card h2 {
+  margin-top: 1rem;
+  font-weight: bold;
+  font-size: 1.5rem;
+   text-decoration: 2px #ffc107 underline;
+  text-underline-offset: 6px;
+}
+.contact-info h1{
+  text-decoration: 2px #ffc107 underline;
+  text-underline-offset: 4px;
+}
+
+.role {
+  color: #555;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.contact-info {
+  max-width: 500px;
+}
+
+.contact-info h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s ease;
+
+}
+
+.primary {
+  background-color: #ffc107;
+   color: black;
+  border: 1px solid black ;
+  font-weight: light;
+}
+
+.primary:hover {
+  background-color: #e0a800;
+}
+
+.secondary {
+  border: 2px solid #333;
+  color: #333;
+  background: none;
+}
+
+.secondary:hover {
+  background-color: #333;
+  color: #fff;
 }
 
 .contact-form {
   display: flex;
   flex-direction: column;
-  width: 100%;
-  max-width: 400px;
-  gap: 20px;
+  gap: 1rem;
 }
 
 .contact-form input,
 .contact-form textarea {
-  padding: 15px;
-  font-size: 16px;
+  padding: 0.8rem;
+  border-radius: 6px;
   border: 1px solid #ccc;
-  border-radius: 8px;
-  outline: none;
+  font-size: 0.9rem;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
 }
 
 .contact-form button {
-  background-color: #2A4759;
-  color: white;
-  padding: 12px;
-  font-size: 16px;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  font-weight: bold;
-  width: 120px;
-  align-self: center;
-}
-
-.contact-form button:hover {
-  background-color: #2A4759;
+  align-self: flex-start;
 }
 .footer{
     height: 200px;
